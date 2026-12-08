@@ -21,7 +21,7 @@
 *.nls
 *.docx
 *.dvi
-*.pdf
+*.pdf 
 
 
 # Other temp files
